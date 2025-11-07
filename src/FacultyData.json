@@ -1,0 +1,16 @@
+{
+   "faculty" : [
+    
+        {
+            "username" : "genious11",
+            "password" : "Gen@11",
+            "name" : "Genious Porwal",
+            "email" : "genious11@gmail.com",
+            "mobileno" : "9876543210"
+
+        }
+
+
+
+    ] 
+}

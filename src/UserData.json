@@ -1,0 +1,37 @@
+{
+    "students" : [ 
+    {
+        "username": "vikash12", 
+        "password":"Vik@12",
+        "name" : "Vikas Patidar",
+        "email" : "vikaspatidar@gmail.com",
+        "mobileno" : "1234567980",
+        "course": "Full Stack Devlopment",
+        "syllabus" : "C Programming, C++ Programming, Core Java Adavance Java, Android Application, Development, HTML, CSS-Bootstap, JavaScript, JQuery, Node Js, React Js, PHP,Laravel, MYSql, Wordpress, Python",
+        "percentage" : "80",
+        "batchtime" : "11:00 Am to 12:00 Am",
+        "faculty" : "Genious Porwal Sir",
+        "fees" : "1 stallment pending please deposite before date 30.10.2024",
+        "task" : "Build an E-commerce website using React",
+        "complete" : "Portfolio"
+ 
+      
+    },
+    {
+         "username": "akshat12", 
+        "password":"Aks@12",
+        "name" : "Akshat Ji",
+        "email" : "akshatpandit@gmail.com",
+        "mobileno" : "1234567980",
+        "course": "MernStack Web Devlopment",
+        "syllabus" : "HTML, CSS-Bootstap, Javascript, JQuary, Node JS, React JS, Mongo.DB, Express JS",
+        "percentage" : "90",
+        "batchtime" : "11:00 Am to 12:00 Am",
+        "faculty" : "Genious Porwal Sir",
+        "fees" : "100% fees Deposited",
+        "task" : "Build an E-commerce website using React",
+        "complete" : "Portfolio"
+    }
+  
+]
+}
